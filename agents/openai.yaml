@@ -1,0 +1,7 @@
+interface:
+  display_name: "Present with Claude"
+  short_description: "Let Codex investigate, then ask Claude to present the answer with clean Markdown and ASCII diagrams."
+  default_prompt: "$present-with-claude"
+policy:
+  allow_implicit_invocation: true
+

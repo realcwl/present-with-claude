@@ -1,0 +1,23 @@
+{
+  "skill_name": "present-with-claude",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "Explain how chart series data fetching avoids stale writes @present-with-claude",
+      "expected_output": "Codex investigates the codebase, creates a discovery pack with evidence and caveats, calls the bundled Claude bridge with normal tools available, then returns Claude's Markdown explanation with an ASCII flow diagram.",
+      "files": []
+    },
+    {
+      "id": 1,
+      "prompt": "What is the boundary between OpenChart AX resource contracts and UI code? $present-with-claude",
+      "expected_output": "Codex performs the primary repository discovery itself, hands a concise evidence-backed summary to Claude, and returns a presentation-focused Markdown answer after optional read-only Claude follow-up.",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "Use Claude as presentation layer: explain where I should add a new indicator data source.",
+      "expected_output": "The skill treats Codex's discovery as primary, lets Claude do read-only follow-up if useful, preserves evidence and uncertainty, and includes file references plus a compact diagram when useful.",
+      "files": []
+    }
+  ]
+}
